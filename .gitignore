@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.env
+.env.*
+.venv/
+venv/
+env/
+.vscode/
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+
+# Local Streamlit and test artifacts
+.streamlit/cache/
+*.log
